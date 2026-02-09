@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(file:*)",
+      "Bash(chmod:*)",
+      "Bash(./verify.sh:*)",
+      "Bash(wc -l src/**/*.py src/*.py)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(venv/bin/pip install:*)",
+      "Bash(apt-cache search:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
